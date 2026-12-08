@@ -1,6 +1,6 @@
 {
- "date": "2026-12-01",
- "paramsVersion": 3,
+ "date": "2026-12-08",
+ "paramsVersion": 4,
  "paramsHash": "68ad70f30e",
  "codeHash": "4cca4c6346",
  "weeks": {
@@ -51,7 +51,8 @@
    9,
    10,
    11,
-   12
+   12,
+   13
   ]
  }
 }

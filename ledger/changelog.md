@@ -131,3 +131,7 @@ Graded live weeks: -0.0090 ± 0.0044 pts (z -2.03, 4 weeks). Leagues that follow
 **Withdrawn the same day:** `tests/run_tests.py` failed with v4 (`trade_engine_regressions`: the trade finder's sample
 league found 6 deals that help both teams, needs 10, and no lopsided deals when asked). Parameters stay at v3; the
 change is not on probation.
+
+## 2026-12-08 — parameters v4: w1 0.7 → 0.6, w2 0.4 → 0.3
+
+Backtest: average miss 5.191 → 5.187 on 9,879 player-games (-0.0045 ± 0.0010, z -4.54; by season 2024 -0.003, 2025 -0.003, 2026 -0.009). Source: bundle of significant single steps. On probation: re-checked on the weeks played from 2026-w14 on.
