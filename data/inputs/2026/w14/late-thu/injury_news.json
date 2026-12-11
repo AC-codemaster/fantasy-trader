@@ -1,0 +1,133 @@
+{
+ "updated": "2026-12-08",
+ "players": [
+  {
+   "name": "De'Von Achane",
+   "team": "MIA",
+   "thru": 18,
+   "note": "Torn ACL vs. Chiefs; out for the season",
+   "src": "ESPN, CBS Sports",
+   "date": "2026-09-28"
+  },
+  {
+   "name": "Ricky Pearsall",
+   "team": "SF",
+   "thru": 18,
+   "note": "Season-ending IR; PCL surgery",
+   "src": "Yahoo Sports, Fox Sports",
+   "date": "2026-09-28"
+  },
+  {
+   "name": "Jaxson Dart",
+   "team": "NYG",
+   "thru": 18,
+   "note": "Meniscus; Giants say he misses the rest of the regular season",
+   "src": "Giants.com",
+   "date": "2026-09-28"
+  },
+  {
+   "name": "Trey Benson",
+   "team": "ARI",
+   "thru": 18,
+   "note": "Knee; waived injured in August and reverted to IR, no return timeline",
+   "src": "NBC Sports, CBS Sports",
+   "date": "2026-08-24"
+  },
+  {
+   "name": "Jake Tonges",
+   "team": "SF",
+   "thru": 18,
+   "note": "Torn MCL; Shanahan says season-ending surgery",
+   "src": "NBC Sports",
+   "date": "2026-09-16"
+  },
+  {
+   "name": "Jaylin Lane",
+   "team": "WAS",
+   "thru": 18,
+   "note": "Fractured, dislocated ankle in London (week 5 IR); likely to miss rest of season",
+   "src": "NFL Network via Field Level Media",
+   "date": "2026-10-05"
+  },
+  {
+   "name": "Josh Oliver",
+   "team": "MIN",
+   "thru": 18,
+   "note": "Torn biceps; surgery, reported out for the season",
+   "src": "ESPN (Fowler) via NBC Sports, RotoBaller",
+   "date": "2026-09-28"
+  },
+  {
+   "name": "Jalen Hurts",
+   "team": "PHI",
+   "thru": 18,
+   "note": "Blood clots (DVT, pulmonary emboli); IR, not cleared while on blood thinners (~3 months), expected to miss rest of season",
+   "src": "The Ringer, CNN, Philadelphia Inquirer",
+   "date": "2026-10-19"
+  },
+  {
+   "name": "Blake Grupe",
+   "team": "LA",
+   "thru": 18,
+   "note": "Torn ACL attempting a tackle in week 6; out for the year",
+   "src": "CBS Sports",
+   "date": "2026-10-19"
+  },
+  {
+   "name": "Gardner Minshew",
+   "team": "ARI",
+   "thru": 18,
+   "note": "Torn UCL in elbow (week 10 at SEA); not expected to play again this season",
+   "src": "ESPN (Schefter), AP",
+   "date": "2026-11-10"
+  },
+  {
+   "name": "Michael Wilson",
+   "team": "ARI",
+   "thru": 18,
+   "note": "Fractured vertebra in neck (week 9); IR, out for the season",
+   "src": "ESPN (Weinfuss, Schefter), AP",
+   "date": "2026-11-10"
+  },
+  {
+   "name": "Kendrick Bourne",
+   "team": "ARI",
+   "thru": 18,
+   "note": "Fractured right tibia (week 8 at DAL); out for the season",
+   "src": "ESPN (Schefter), NFL Network (Rapoport)",
+   "date": "2026-11-02"
+  },
+  {
+   "name": "Lamar Jackson",
+   "team": "BAL",
+   "thru": 15,
+   "note": "Broken, dislocated right thumb (week 8 at BUF), surgery; 6-10 week recovery, Ravens see a chance he returns week 16 vs CLE",
+   "src": "ESPN, The Fantasy Footballers, ClutchPoints",
+   "date": "2026-12-01"
+  },
+  {
+   "name": "Tyler Huntley",
+   "team": "BAL",
+   "thru": 18,
+   "note": "Turf toe (right foot); out for the rest of the season",
+   "src": "ESPN (Schefter), NFL Network (Rapoport), BaltimoreRavens.com",
+   "date": "2026-11-24"
+  },
+  {
+   "name": "Chimere Dike",
+   "team": "TEN",
+   "thru": 18,
+   "note": "Shoulder injury (week 12 at JAX); season-ending surgery, Saleh says, placed on IR",
+   "src": "Tennessee Titans, TSN/AP",
+   "date": "2026-12-08"
+  },
+  {
+   "name": "Drake Maye",
+   "team": "NE",
+   "thru": 15,
+   "note": "Fractured right fibula (week 10 vs DET), no surgery; out at least six weeks per Rapoport, possible return for final week or two",
+   "src": "NFL Network (Rapoport) via Boston.com, TSN",
+   "date": "2026-12-08"
+  }
+ ]
+}
