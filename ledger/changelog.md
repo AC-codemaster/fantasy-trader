@@ -149,3 +149,11 @@ unchanged (1 = as fitted; > 1 moves work from backups to the lead back). In `pip
 for both replays (after refreshing the stale offense champion with a dry run of the unchanged code: nflverse had
 revised past weeks); db.json identical (m, a, s, f) for all 501 players; `--only rb_conc --dry-run` ran (1.1: +0.0022,
 z 1.14; 0.9: +0.0019, z 0.89 — neither passes yet).
+
+## 2026-12-15 — parameters v5: expertWeight 0.2 → 0.25, weeklyExpert 0.25 → 0.3
+
+Graded live weeks: -0.0058 ± 0.0029 pts (z -2.03, 7 weeks). Leagues that follow the model's expert defaults pick this up.
+
+**Withdrawn the same day:** `tests/run_tests.py` failed with v5 (`trade_engine_regressions`: the trade finder's sample
+league found 6 deals that help both teams, needs 10, and no lopsided deals when asked — the same failure as on
+2026-11-24). Parameters stay at v4; the change is not on probation.

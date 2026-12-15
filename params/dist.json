@@ -40,45 +40,45 @@
  },
  "mean": {
   "QB": {
-   "vr": 0.906,
-   "vt": 0.971,
+   "vr": 0.909,
+   "vt": 0.972,
    "ypc": 1.159,
-   "rtd": 1.22,
+   "rtd": 1.226,
    "ypr": 1.0,
    "ctd": 1.0,
-   "py": 0.987,
-   "ptd": 1.052,
-   "int": 0.939
+   "py": 0.988,
+   "ptd": 1.056,
+   "int": 0.938
   },
   "RB": {
    "vr": 1.053,
-   "vt": 1.026,
-   "ypc": 1.003,
-   "rtd": 1.116,
-   "ypr": 1.037,
-   "ctd": 1.106,
+   "vt": 1.025,
+   "ypc": 1.002,
+   "rtd": 1.114,
+   "ypr": 1.036,
+   "ctd": 1.111,
    "py": 1.0,
    "ptd": 1.0,
    "int": 1.0
   },
   "WR": {
    "vr": 0.925,
-   "vt": 1.032,
-   "ypc": 0.834,
-   "rtd": 1.096,
-   "ypr": 1.022,
-   "ctd": 1.031,
+   "vt": 1.033,
+   "ypc": 0.832,
+   "rtd": 1.129,
+   "ypr": 1.021,
+   "ctd": 1.035,
    "py": 1.0,
    "ptd": 1.0,
    "int": 1.0
   },
   "TE": {
    "vr": 1.0,
-   "vt": 1.029,
+   "vt": 1.031,
    "ypc": 1.0,
    "rtd": 1.0,
-   "ypr": 1.021,
-   "ctd": 1.074,
+   "ypr": 1.022,
+   "ctd": 1.069,
    "py": 1.0,
    "ptd": 1.0,
    "int": 1.0
@@ -214,10 +214,10 @@
    ]
   },
   "means": {
-   "crps": 3.6541,
-   "mean_sim": 10.049,
-   "mean_act": 10.076,
-   "prob_error": 0.0154
+   "crps": 3.6578,
+   "mean_sim": 10.05,
+   "mean_act": 10.082,
+   "prob_error": 0.0136
   }
  },
  "pplay": {
@@ -236,7 +236,7 @@
   "n": {
    "questionable": 587,
    "doubtful": 83,
-   "listed_no_status": 1636,
+   "listed_no_status": 1640,
    "seasons": [
     2023,
     2024,
@@ -300,5 +300,5 @@
   ],
   "note": "fitted on box scores (dist/fit_dist.py fit_kdst); see its docstring"
  },
- "meansFitted": "2026-12-08"
+ "meansFitted": "2026-12-15"
 }

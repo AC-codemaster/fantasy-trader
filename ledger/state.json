@@ -1,5 +1,5 @@
 {
- "rotation": 12,
+ "rotation": 14,
  "probation": [
   {
    "change": {
@@ -18,17 +18,17 @@
   }
  ],
  "lastRun": {
-  "date": "2026-12-08",
-  "week": "2026-w14",
-  "tested": 12,
-  "adopted": "w1 0.7 \u2192 0.6, w2 0.4 \u2192 0.3",
+  "date": "2026-12-15",
+  "week": "2026-w15",
+  "tested": 11,
+  "adopted": "expertWeight 0.2 \u2192 0.25, weeklyExpert 0.25 \u2192 0.3 (withdrawn: trade_engine_regressions failed)",
   "parity": {
-   "week": "2026-w13",
-   "n": 208,
-   "r": 0.974,
-   "meanAbsDiff": 0.66,
+   "week": "2026-w14",
+   "n": 228,
+   "r": 0.986,
+   "meanAbsDiff": 0.5,
    "ok": true
   }
  },
- "rotation_kd": 5
+ "rotation_kd": 6
 }
