@@ -35,11 +35,25 @@ QB_PRIOR = {1: 0.95, 2: 0.04, 3: 0.01}
 CUR_OK = ("ACT", "INA", "RES", "EXE")
 BASE = dict(prior_games=3.0, prior_moved=1.5, vet_prior=0.6, team_prior=3.0, w1=0.8, w2=0.4, decay=1.0,
             K=dict(ypa=150, ptd=250, int=300, ypc=100, rtd=150, cr=40, ypt=60, rectd=120, cpa=150, fl=250, two=400),
-            env=None, qb_iters=300, low_target=0.0, damp=0.0, ret_disc=1.0, prior_track=0.0, blend2=0.0, rookie_prior=0.0,
+            env=None, qb_iters=300, low_target=0.0, damp=0.0, ret_disc=1.0, prior_track=0.0, blend2=0.0, rookie_prior=0.0, rb_conc=1.0,
             yoy=None, low_volume=None)   # yoy / low_volume: annual-refit challengers (None = params/annual.json)
 # rookie prior (same as build_db.py): pseudo-opportunities per unit of rookie_prior at the rookie model's rates
 ROOKIE_OPPS = {"QB": {"attempts": 150}, "RB": {"carries": 60, "targets": 20}, "WR": {"targets": 40}, "TE": {"targets": 30}}
 ROOKIE_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "rookie", "predictions.csv")
+
+
+def rb_concentrate(u, posmap, g):
+    """RB workload concentration (same as pipeline/build_db.py): backfield share weights raised to the power g,
+    rescaled so the backs' total is unchanged; g = 1 leaves them as fitted."""
+    rb = [k_ for k_, v_ in u.items() if posmap.get(k_) == "RB" and v_ > 0]
+    s1 = sum(u[k_] for k_ in rb)
+    s2 = sum(u[k_] ** g for k_ in rb)
+    if s1 <= 0 or s2 <= 0:
+        return u
+    out = dict(u)
+    for k_ in rb:
+        out[k_] = u[k_] ** g * s1 / s2
+    return out
 
 
 def load_rookies(S, path=None):
@@ -345,6 +359,10 @@ class Season:
                 else:
                     tot = sum(u0.values()) or 1.0
                     u = {k_: v for k_, v in u0.items()}
+                if c != "p" and float(P.get("rb_conc", 1.0)) != 1.0:
+                    pm = rows.drop_duplicates("player_id", keep="last").set_index("player_id").position.to_dict()
+                    pm.update(members.position.to_dict())
+                    u = rb_concentrate(u, pm, float(P["rb_conc"]))
                 for pid in here:
                     U[c][(tm, pid)] = u.get(pid, 0.0)
         # efficiency

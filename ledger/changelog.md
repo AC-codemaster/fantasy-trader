@@ -135,3 +135,17 @@ change is not on probation.
 ## 2026-12-08 — parameters v4: w1 0.7 → 0.6, w2 0.4 → 0.3
 
 Backtest: average miss 5.191 → 5.187 on 9,879 player-games (-0.0045 ± 0.0010, z -4.54; by season 2024 -0.003, 2025 -0.003, 2026 -0.009). Source: bundle of significant single steps. On probation: re-checked on the weeks played from 2026-w14 on.
+
+## 2026-12-15 — structural: rb_conc (not active until the gate adopts it)
+
+Lean: **RB level** flagged on the hindsight basis in each of the last 3 graded weeks (actual − projection +1.65 ± 0.46
+after week 12, +1.39 ± 0.41 after week 13, +1.32 ± 0.38 after week 14 pts/player), with **RB opportunities** alongside it
+(+1.58, +1.56, +1.49 carries+targets). Its mapped parameters (team_prior, prior_games, K_ypc, K_rtd; also decay and damp)
+were tested in both directions on 2026-11-17 and 2026-11-24 without an adoption. Since team pools are fixed and the
+lean is on fantasy-relevant backs who played, the work looks too evenly spread inside backfields.
+Idea: `rb_conc`, an exponent on each team's RB carry and target share weights, rescaled so the backs' total share is
+unchanged (1 = as fitted; > 1 moves work from backups to the lead back). In `pipeline/build_db.py` and
+`backtest/backtest_core.py` (same `rb_concentrate`), mapped in `tools/ftlib.py`. Checks: tests 18/18; neutral check OK
+for both replays (after refreshing the stale offense champion with a dry run of the unchanged code: nflverse had
+revised past weeks); db.json identical (m, a, s, f) for all 501 players; `--only rb_conc --dry-run` ran (1.1: +0.0022,
+z 1.14; 0.9: +0.0019, z 0.89 — neither passes yet).

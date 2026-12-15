@@ -640,6 +640,23 @@ def prior_strength(pid, pos, team, c):
 # ROOKIE_PRIOR weights it: shares count like ROOKIE_PRIOR x PRIOR_GAMES games; efficiency gets ROOKIE_PRIOR x
 # ROOKIE_OPPS pseudo-opportunities at the predicted rates. 0 = no prior (the model before Oct 12, 2026, exactly).
 # QB pass attempts keep the depth-chart prior.
+# RB workload concentration (structural, 2026-12-15): within each team's backfield, carry and target share weights
+# are raised to the power RB_CONC and rescaled so the backs' total share is unchanged. 1 = as fitted (the model
+# before Dec 15, 2026, exactly); > 1 moves work from backups to the lead back. Same function in backtest_core.py.
+RB_CONC = prm("rb_conc", 1.0)
+
+
+def rb_concentrate(u, posmap, g):
+    rb = [k_ for k_, v_ in u.items() if posmap.get(k_) == "RB" and v_ > 0]
+    s1 = sum(u[k_] for k_ in rb)
+    s2 = sum(u[k_] ** g for k_ in rb)
+    if s1 <= 0 or s2 <= 0:
+        return u
+    out = dict(u)
+    for k_ in rb:
+        out[k_] = u[k_] ** g * s1 / s2
+    return out
+
 ROOKIE_PRIOR = prm("rookie_prior", 0.0)
 ROOKIE_OPPS = {"QB": {"attempts": 150}, "RB": {"carries": 60, "targets": 20}, "WR": {"targets": 40}, "TE": {"targets": 30}}
 ROOKIES = {}
@@ -711,6 +728,8 @@ for tm in teams:
         if tot0 > 1:
             u0 = {k_: v / tot0 for k_, v in u0.items()}
         u, _, _, _ = fit_luce(s26, status_by, tm, col, poss, cur, u0, n, decay=DECAY)
+        if c != "p" and RB_CONC != 1.0:
+            u = rb_concentrate(u, {pid: cur_team.loc[pid].position for pid in cur}, RB_CONC)
         for pid in cur:
             U[c][(tm, pid)] = u.get(pid, 0.0)
 
