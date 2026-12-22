@@ -157,3 +157,10 @@ Graded live weeks: -0.0058 ± 0.0029 pts (z -2.03, 7 weeks). Leagues that follow
 **Withdrawn the same day:** `tests/run_tests.py` failed with v5 (`trade_engine_regressions`: the trade finder's sample
 league found 6 deals that help both teams, needs 10, and no lopsided deals when asked — the same failure as on
 2026-11-24). Parameters stay at v4; the change is not on probation.
+
+## 2026-12-22 — parameters v5: expertWeight 0.2 → 0.25, weeklyExpert 0.25 → 0.3
+
+Graded live weeks: -0.0056 ± 0.0026 pts (z -2.14, 8 weeks). Leagues that follow the model's expert defaults pick this up.
+
+Withdrawn the same day: tests failed with v5 (`trade_engine_regressions`: trade finder, sample league, 6 deals that
+help both teams, needs 10; same as 2026-11-24 and 2026-12-15). Parameters stay at v4.
