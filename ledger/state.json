@@ -1,34 +1,34 @@
 {
- "rotation": 16,
+ "rotation": 18,
  "probation": [
   {
    "change": {
     "w1": [
-     0.7,
-     0.6
+     0.6,
+     0.5
     ],
     "w2": [
-     0.4,
-     0.3
+     0.3,
+     0.2
     ]
    },
-   "since": "2026-w14",
+   "since": "2026-w17",
    "kind": "backtest",
-   "version": 4
+   "version": 5
   }
  ],
  "lastRun": {
-  "date": "2026-12-22",
-  "week": "2026-w16",
-  "tested": 11,
-  "adopted": "expertWeight 0.2 \u2192 0.25, weeklyExpert 0.25 \u2192 0.3 (withdrawn: trade_engine_regressions failed)",
+  "date": "2026-12-29",
+  "week": "2026-w17",
+  "tested": 12,
+  "adopted": "w1 0.6 \u2192 0.5, w2 0.3 \u2192 0.2",
   "parity": {
-   "week": "2026-w15",
-   "n": 251,
-   "r": 0.986,
-   "meanAbsDiff": 0.62,
+   "week": "2026-w16",
+   "n": 239,
+   "r": 0.978,
+   "meanAbsDiff": 0.65,
    "ok": true
   }
  },
- "rotation_kd": 7
+ "rotation_kd": 8
 }
