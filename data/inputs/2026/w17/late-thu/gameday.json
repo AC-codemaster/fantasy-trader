@@ -1,0 +1,29 @@
+{
+ "updated": "2026-12-31T21:05:00-05:00",
+ "teams": {
+  "BAL": {
+   "inactive": [
+    "Chidobe Awuzie",
+    "Kyle Hamilton",
+    "Keyon Martin",
+    "Marlon Humphrey",
+    "Ronnie Stanley",
+    "Aeneas Peebles",
+    "Rayshaun Benny"
+   ],
+   "src": "baltimoreravens.com, Yahoo Sports, via web search; sites not fetchable from this session"
+  },
+  "CIN": {
+   "inactive": [
+    "Dax Hill",
+    "Swayze Bozeman",
+    "Cedric Johnson",
+    "Brian Parker II",
+    "Dalton Risner",
+    "Landon Robinson",
+    "Shemar Stewart"
+   ],
+   "src": "Yahoo Sports, Yardbarker (Bengals' official post), via web search; sites not fetchable from this session"
+  }
+ }
+}
